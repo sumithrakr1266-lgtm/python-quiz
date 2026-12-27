@@ -1,0 +1,11 @@
+Which keyword defines a function in Python?|def
+Which data type stores key-value pairs?|dictionary,dict
+Which function returns the length of a list?|len
+Which symbol starts a comment in Python?|#
+Which loop repeats while a condition is true?|while
+Which method adds an item to the end of a list?|append
+Which data type is written with round brackets and cannot be changed?|tuple
+Which keyword exits a loop early?|break
+Which function reads text typed by the user?|input
+Which module is used to shuffle a list?|random
+Which method removes spaces from both ends of a string?|strip
