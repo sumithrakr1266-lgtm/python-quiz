@@ -1,6 +1,4 @@
 import random
-
-
 def load_questions(path):
     """Read 'question|answer' lines and return a list of dictionaries."""
     questions = []
@@ -16,7 +14,6 @@ def load_questions(path):
             questions.append({"question": parts[0].strip(),
                               "answer": parts[1].strip()})
     return questions
-
 
 def ask_question(q):
     """Ask one question. Return True if the answer is correct."""
